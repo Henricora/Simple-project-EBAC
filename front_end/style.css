@@ -1,0 +1,106 @@
+/* Fundo geral */
+body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+
+/* Topo roxo */
+.topo {
+    width: 100%;
+    background: #80008a;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.logo {
+    width: 70px;
+    display: block;
+    margin: auto;
+}
+
+.topo h1 {
+    margin: 10px 0 0 0;
+    color: #fff;
+}
+
+/* Área principal */
+.container {
+    width: 60%;
+    margin: 40px auto;
+}
+
+/* Cartões */
+.card {
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.card h2 {
+    color: #d43cff;
+}
+
+/* Imagem */
+.imagem-gato {
+    width: 250px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* Formulário estilo do site */
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario input {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.formulario button {
+    margin-top: 15px;
+    padding: 12px;
+    background: #80008a;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario button:hover {
+    background: #a100b3;
+}
+
+/* Botões de navegação */
+.btn-cadastro {
+    display: block;
+    width: 200px;
+    text-align: center;
+    margin: 20px auto;
+    padding: 12px;
+    background: #80008a;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.btn-cadastro:hover {
+    background: #a100b3;
+}
